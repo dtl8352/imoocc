@@ -56,7 +56,7 @@ scandir==1.6
 simplegeneric==0.8.1
 simplejson==3.13.2
 six==1.11.0
-tablib==0.12.1
+tablib==3.10.0
 traitlets==4.3.2
 unicodecsv==0.14.1
 urllib3==1.22
